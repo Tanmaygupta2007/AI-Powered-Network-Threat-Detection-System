@@ -168,10 +168,10 @@ streamlit run app.py
 
 ## 👤 Author
 
-**Your Name**
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+Tanmay Gupta 
+- 💼 LinkedIn: www.linkedin.com/in/tanmay-gupta
 - 🐙 GitHub: [github.com/yourusername](https://github.com/yourusername)
-- 📧 Email: your@email.com
+
 
 ---
 
